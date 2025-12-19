@@ -227,3 +227,8 @@ find
 rm ./roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
 touch client/assets/fonts/roboto-light.woff
+find -name ./client/assets/fonts/
+find -wholename ./client/assets/fonts/
+find
+find --help
+find client/assets/fonts
