@@ -169,3 +169,4 @@ cd images
 touch background.jpg
 cd websites
 cd ../../..
+cd images
