@@ -76,3 +76,4 @@ cd src
 cd ..
 cd ..
 cd ../..
+ls --color=auto
