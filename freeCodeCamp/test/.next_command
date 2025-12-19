@@ -69,3 +69,9 @@ pwd
 ls --color=auto
 more index.js
 cd ..
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cd src
+cd ..
+cd ..
