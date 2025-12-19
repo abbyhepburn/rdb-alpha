@@ -208,3 +208,12 @@ find
 rmdir icons
 find
 mkdir client/assets/icons
+mv ./CodeAlly.svg icons
+mv icons CodeAlly.svg
+mv ./CodeAlly.svg ./assets/icons
+find -name CodeAlly
+find -name CodeAlly.svg
+find
+mv ./assets/icons CodeAlly.svg
+mv ./CodeAlly.svg clients/assets/icons
+mv ./CodeAlly.svg client/assets/icons
