@@ -98,3 +98,5 @@ cd .
 cd website
 cd .
 touch background.jpg
+touch header.[ng
+touch header.png
