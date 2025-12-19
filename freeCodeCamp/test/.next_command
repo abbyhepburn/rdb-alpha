@@ -185,3 +185,5 @@ cd ..
 ls --color=auto
 find --images
 find -name images
+mv ./header.png assets/images
+mv ./header.png ./client/assets/images/
