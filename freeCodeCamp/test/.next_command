@@ -170,3 +170,4 @@ touch background.jpg
 cd websites
 cd ../../..
 cd images
+ls --color=auto
