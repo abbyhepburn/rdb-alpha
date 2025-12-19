@@ -102,3 +102,8 @@ touch header.[ng
 touch header.png
 touch footer.jpeg
 ls --color=auto
+rm
+rm --help
+rm ./header.[ng
+ls --color=auto
+touch roboto.font
