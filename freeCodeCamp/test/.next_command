@@ -115,3 +115,4 @@ touch CodeRoad.svg
 touch freeCodecamp.svg
 rm ./freeCodecamp.svg
 touch freeCodeCamp.svg
+ls --color=auto
