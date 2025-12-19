@@ -180,3 +180,4 @@ ls --color=auto
 mv websites header.png
 ls --color=auto
 mv header.png ..
+ls --color=auto
