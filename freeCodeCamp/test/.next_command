@@ -232,3 +232,4 @@ find -wholename ./client/assets/fonts/
 find
 find --help
 find client/assets/fonts
+touch client/assets/fonts/lato-bold.ttf
