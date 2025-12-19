@@ -171,3 +171,12 @@ cd websites
 cd ../../..
 cd images
 ls --color=auto
+mv ./header.png websites
+mv ./header.png ..
+cd ..
+ls --color=auto
+cd images
+ls --color=auto
+mv websites header.png
+ls --color=auto
+mv header.png ..
